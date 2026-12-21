@@ -2,38 +2,23 @@
 
 ## Reporting a vulnerability
 
-If you discover a security vulnerability in aozora-obsidian — an XSS in
-the rendered preview, a sandbox escape via the WebView bridge, an
-unsafe `eval` path, or anything with exploitative potential — **do not
-open a public issue**. Instead:
+To report a vulnerability, email [security@yasunobu.dev](mailto:security@yasunobu.dev) with the subject `[aozora-obsidian security] <short summary>`.
+You can also use [GitHub's private reporting form](https://github.com/P4suta/aozora-obsidian/security/advisories/new).
+Keep vulnerability details out of public issues.
 
-1. Preferred: open a private report via
-   [GitHub Security Advisories](https://github.com/P4suta/aozora-obsidian/security/advisories/new).
-2. Alternative: email the maintainer at
-   `42543015+P4suta@users.noreply.github.com` with the subject
-   `[aozora-obsidian security] <short summary>`.
+Examples include cross-site scripting in the preview, WebView sandbox escapes, and unsafe calls to `eval`.
 
 ## Response expectations
 
-- We acknowledge reports within **7 days**.
+The maintainers acknowledge reports within **7 days**.
 
 ## Scope
 
-In scope:
-- HTML-escape bypass in the rendered preview pane.
-- Plugin-process privilege escalation reachable from vault content.
+The policy covers HTML escaping failures in the preview and privilege escalation in the plugin process through vault content.
 
-Out of scope:
-- Vulnerabilities in aozora itself — please report those at
-  <https://github.com/P4suta/aozora/security/advisories/new>.
-- Vulnerabilities in Obsidian itself — report to Obsidian's
-  team via their published channel.
+For vulnerabilities in the parser, follow the [aozora security policy](https://github.com/P4suta/aozora/blob/main/SECURITY.md).
+Report vulnerabilities in Obsidian to the Obsidian team.
 
 ## Supported versions
 
-aozora-obsidian is pre-1.0. Only the `main` branch is supported.
-
-| Version | Supported |
-|---|---|
-| main  | ✅ |
-| <1.0  | ❌ (use main) |
+Until version 1.0, the maintainers support only the `main` branch.
