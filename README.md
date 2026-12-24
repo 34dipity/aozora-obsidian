@@ -7,8 +7,8 @@ Render Aozora Bunko notation in Obsidian.
 ```sh
 # No prebuilt release is available yet; build from source.
 # Requires Docker 24+, Docker Compose 2.20+, and just.
-git clone https://github.com/P4suta/aozora-obsidian.git
-git clone https://github.com/P4suta/aozora.git
+git clone https://github.com/34dipity/aozora-obsidian.git
+git clone https://github.com/34dipity/aozora.git
 cd aozora-obsidian
 just build
 export OBSIDIAN_VAULT=/path/to/vault
@@ -28,7 +28,7 @@ ln -s "$PWD" "$OBSIDIAN_VAULT/.obsidian/plugins/aozora"
 
 ## Contact
 
-Report bugs and request features in [GitHub Issues](https://github.com/P4suta/aozora-obsidian/issues).
+Report bugs and request features in [GitHub Issues](https://github.com/34dipity/aozora-obsidian/issues).
 For private inquiries or questions about more than one project, email [hi@yasunobu.dev](mailto:hi@yasunobu.dev).
 Follow the [security policy](SECURITY.md) to report a vulnerability.
 
