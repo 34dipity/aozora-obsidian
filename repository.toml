@@ -3,8 +3,8 @@ summary = "Render Aozora Bunko notation in Obsidian"
 install = """
 # No prebuilt release is available yet; build from source.
 # Requires Docker 24+, Docker Compose 2.20+, and just.
-git clone https://github.com/P4suta/aozora-obsidian.git
-git clone https://github.com/P4suta/aozora.git
+git clone https://github.com/34dipity/aozora-obsidian.git
+git clone https://github.com/34dipity/aozora.git
 cd aozora-obsidian
 just build
 export OBSIDIAN_VAULT=/path/to/vault
@@ -23,4 +23,4 @@ apache_sha256 = "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d3
 
 [[consent]]
 contributor = "Yasunobu"
-evidence = "https://github.com/P4suta/aozora-obsidian/commit/d5764ab431729befc16a6fc8fd82c5a82d80ce48"
+evidence = "https://github.com/34dipity/aozora-obsidian/commit/d5764ab431729befc16a6fc8fd82c5a82d80ce48"
