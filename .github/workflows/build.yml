@@ -25,7 +25,7 @@ jobs:
       - name: Checkout sibling aozora crate
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          repository: P4suta/aozora
+          repository: 34dipity/aozora
           path: aozora
 
       - name: Set up Docker Buildx
@@ -59,8 +59,6 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - uses: crate-ci/typos@53821664afd79bb88fcdd22fdc2f49d8d3f6cac9 # v1
 
-  # The one status check branch protection requires,
-  # named the same in every P4suta repository.
   # It passes only when every job it needs succeeded or was skipped.
   required:
     name: required

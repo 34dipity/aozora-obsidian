@@ -6,11 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Feature requests for the **parser** itself (new Aozora
-        notation, AST shape, gaiji handling) belong on the
-        [`aozora` repo](https://github.com/P4suta/aozora/issues/new/choose).
-        Anything Obsidian-surface (post-processor behaviour, live-preview
-        decorations, settings panel, mobile UX) belongs here.
+        Feature requests for the **parser** itself (new Aozora notation, AST shape, gaiji handling) belong on the [`aozora` repo](https://github.com/34dipity/aozora/issues/new/choose).
+        Anything Obsidian-surface (post-processor behaviour, live-preview decorations, settings panel, mobile UX) belongs here.
 
   - type: input
     id: component

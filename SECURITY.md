@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 To report a vulnerability, email [security@yasunobu.dev](mailto:security@yasunobu.dev) with the subject `[aozora-obsidian security] <short summary>`.
-You can also use [GitHub's private reporting form](https://github.com/P4suta/aozora-obsidian/security/advisories/new).
+You can also use [GitHub's private reporting form](https://github.com/34dipity/aozora-obsidian/security/advisories/new).
 Keep vulnerability details out of public issues.
 
 Examples include cross-site scripting in the preview, WebView sandbox escapes, and unsafe calls to `eval`.
@@ -16,7 +16,7 @@ The maintainers acknowledge reports within **7 days**.
 
 The policy covers HTML escaping failures in the preview and privilege escalation in the plugin process through vault content.
 
-For vulnerabilities in the parser, follow the [aozora security policy](https://github.com/P4suta/aozora/blob/main/SECURITY.md).
+For vulnerabilities in the parser, follow the [aozora security policy](https://github.com/34dipity/aozora/blob/main/SECURITY.md).
 Report vulnerabilities in Obsidian to the Obsidian team.
 
 ## Supported versions

@@ -27,8 +27,8 @@ The build uses Docker for the Rust, WebAssembly, Bun, and Node toolchains.
 Clone both repositories into the same parent directory, then build the plugin:
 
 ```sh
-git clone https://github.com/P4suta/aozora-obsidian.git
-git clone https://github.com/P4suta/aozora.git
+git clone https://github.com/34dipity/aozora-obsidian.git
+git clone https://github.com/34dipity/aozora.git
 cd aozora-obsidian
 just build
 ```
@@ -58,7 +58,7 @@ Add a fenced block to a note to render a ruby annotation in Reading view:
 See [contributor guidance](../CONTRIBUTING.md) for the Docker-based development commands.
 [ADR-0001](adr/0001-bundle-aozora-as-wasm.md) records the parser integration decision.
 [ADR-0002](adr/0002-docker-first-development.md) describes the development environment.
-The parser source and its third-party attributions are in the [aozora repository](https://github.com/P4suta/aozora).
+The parser source and its third-party attributions are in the [aozora repository](https://github.com/34dipity/aozora).
 
 ## License and attributions
 

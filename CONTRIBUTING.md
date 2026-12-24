@@ -4,7 +4,7 @@ Thank you for considering a contribution.
 
 ## License agreement
 
-The [existing license agreement](https://github.com/P4suta/aozora-obsidian/blob/420a52279454d33c1e1193a85c1621ba6ec751f5/CONTRIBUTING.md#licence-agreement) states:
+The [existing license agreement](https://github.com/34dipity/aozora-obsidian/blob/420a52279454d33c1e1193a85c1621ba6ec751f5/CONTRIBUTING.md#licence-agreement) states:
 
 ```text
 By submitting a contribution to this repository you agree that your contribution is offered under the project's dual licence — Apache-2.0 OR MIT, at the user's option.

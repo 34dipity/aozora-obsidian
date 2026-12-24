@@ -1,8 +1,8 @@
 # GitHub auto-requests review from CODEOWNERS on PRs.
-# aozora-obsidian is a single-maintainer project; route everything to @P4suta.
+# aozora-obsidian is a single-maintainer project; route everything to @34dipity.
 
-* @P4suta
+* @34dipity
 
-/.github/workflows/ @P4suta
-/src/                @P4suta
-/scripts/            @P4suta
+/.github/workflows/ @34dipity
+/src/                @34dipity
+/scripts/            @34dipity
