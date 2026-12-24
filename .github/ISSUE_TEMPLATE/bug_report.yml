@@ -15,7 +15,7 @@ body:
         If the underlying bug is in the parser itself (panic on
         well-formed Aozora notation, wrong AST, gaiji misresolution),
         please file it on the
-        [`aozora` repo](https://github.com/P4suta/aozora/issues/new/choose)
+        [`aozora` repo](https://github.com/34dipity/aozora/issues/new/choose)
         instead — aozora-obsidian just bundles that parser as WASM.
 
   - type: input
