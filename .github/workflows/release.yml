@@ -21,7 +21,7 @@ jobs:
       - name: Checkout sibling aozora crate
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          repository: P4suta/aozora
+          repository: 34dipity/aozora
           path: aozora
 
       - name: Set up Docker Buildx
