@@ -23,17 +23,16 @@ ARG RUST_VERSION=1.95.0
 ARG BUN_VERSION=1.2.23
 ARG WASM_PACK_VERSION=0.14.0
 ARG JUST_VERSION=1.36.0
-# Upstream binaryen — Debian Bookworm's apt binaryen lags far enough
-# behind that wasm-opt rejects Rust 1.95's bulk-memory + sign-ext
-# opcodes even with `--all-features`. Pulling the prebuilt release
-# from the WebAssembly/binaryen GitHub releases keeps us current.
 ARG BINARYEN_VERSION=129
 
 ##############################################################################
 # Stage: wasm-toolchain — Rust + wasm-pack + binaryen + system deps
 ##############################################################################
-FROM rust:${RUST_VERSION}-bookworm AS wasm-toolchain
+FROM rust:${RUST_VERSION}-trixie AS wasm-toolchain
 
+SHELL ["/bin/bash", "-o", "pipefail", "-c"]
+
+# hadolint ignore=DL3008
 RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
     --mount=type=cache,target=/var/lib/apt,sharing=locked \
     apt-get update && \
@@ -76,6 +75,7 @@ WORKDIR /aozora
 FROM wasm-toolchain AS wasm-builder
 
 # Pull in the sibling aozora repo from the additional build context.
+# hadolint ignore=DL3022
 COPY --from=aozora . /aozora
 
 # wasm-pack writes pkg/ next to the crate; we then run a fresh
@@ -88,7 +88,7 @@ RUN --mount=type=cache,target=/usr/local/cargo/registry,sharing=locked \
     /opt/binaryen/bin/wasm-opt -O3 --all-features --enable-bulk-memory-opt \
         crates/aozora-wasm/pkg/aozora_wasm_bg.wasm \
         -o /out/aozora.wasm && \
-    cp -r crates/aozora-wasm/pkg /out/pkg
+    cp -R crates/aozora-wasm/pkg /out/pkg
 
 ##############################################################################
 # Stage: wasm-output — file-only image consumed by `docker buildx --output`
@@ -106,6 +106,9 @@ FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841
 FROM oven/bun:${BUN_VERSION}-debian AS bun-base
 COPY --from=node-runtime /usr/local/bin/node /usr/local/bin/node
 
+SHELL ["/bin/bash", "-o", "pipefail", "-c"]
+
+# hadolint ignore=DL3008
 RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
     --mount=type=cache,target=/var/lib/apt,sharing=locked \
     apt-get update && \
